@@ -1,0 +1,5 @@
+{"Version":"2012-10-17","Statement":[
+{"Effect":"Allow","Action":["dynamodb:GetItem","dynamodb:PutItem","dynamodb:Query","dynamodb:UpdateItem","dynamodb:DeleteItem"],
+ "Resource":["arn:aws:dynamodb:ap-south-1:*:table/Users","arn:aws:dynamodb:ap-south-1:*:table/Bookings"]},
+{"Effect":"Allow","Action":"textract:DetectDocumentText","Resource":"*"},
+{"Effect":"Allow","Action":["sns:Publish","sns:Subscribe"],"Resource":"arn:aws:sns:ap-south-1:*:TravelGoAlerts"}]}
