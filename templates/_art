@@ -1,0 +1,10 @@
+{% macro art(city) %}<svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+{% set sky={"Goa":["#ff9a62","#ffd9a0"],"Bengaluru":["#3fae8f","#bdeccb"],"Mumbai":["#3b4a8f","#f29c8f"],"Delhi":["#d9694c","#f8cf8c"],"Chennai":["#1c86c9","#a9e2f5"],"Tirupati":["#7b56b3","#f5bfa0"]}[city] %}
+<rect width="200" height="120" fill="{{sky[0]}}"/><rect y="50" width="200" height="70" fill="{{sky[1]}}" opacity=".55"/><circle cx="160" cy="30" r="14" fill="#fff3c4"/>
+<g fill="#12264f" opacity=".85">
+{% if city=="Goa" %}<path d="M46 120q4-40 14-60h5q-8 26-9 60zM62 60q-24-10-34 8q18-8 34-8q-12-24-32-18q20 2 32 18q8-24 30-20q-20 4-30 20q22-8 34 10q-18-12-34-10zM0 104q50-10 100 0t100 0v16H0z"/>
+{% elif city=="Delhi" %}<path d="M58 120V52h16v68h-12zM106 52h-16v68h16zM58 52h48V40H58zM70 40q12-14 24 0zM128 120l6-80 5-12 5 12 6 80zM0 112h200v8H0z"/>
+{% elif city=="Mumbai" %}<path d="M50 120V54h100v66h-30V90q-20-30-40 0v30zM46 54h14V40H46zM140 54h14V40h-14zM78 54q22-28 44 0zM0 112h200v8H0z"/>
+{% elif city=="Chennai" %}<path d="M76 120l6-24h36l6 24zM84 96l4-20h24l4 20zM90 76l3-18h14l3 18zM94 58q6-16 12 0zM0 108q50-10 100 0t100 0v12H0z"/>
+{% elif city=="Tirupati" %}<path d="M0 120L50 62l30 30 36-44 44 52 16-16 24 24v12zM98 48h36v-8H98zM104 40q12-20 24 0z"/>
+{% else %}<path d="M20 120V72h24v48zM52 120V50h28v70zM88 120V80h22v40zM150 120V66h30v54zM122 120V96h8v24zM126 70a18 18 0 1 0 .1 0zM0 112h200v8H0z"/>{% endif %}</g></svg>{% endmacro %}
